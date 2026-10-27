@@ -25,12 +25,14 @@ Prior to that, I obtained my bachelor degree in Data Science and Big Data Techno
 I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
 -->
 
+**📢📢 We present, to our knowledge, the first comprehensive survey of knowledge extraction threats and defenses in LLM agent ecosystems, available on [Preprints.org](https://www.preprints.org/manuscript/202610.2538). We hope this survey draws greater attention to the security of knowledge assets and the intellectual property concerns surrounding their extraction and use.**
+
 # 🔥 News
+- *2026.10*: &nbsp;Our paper ***A Survey of Knowledge Extraction Attacks and Defenses in LLM Agent Ecosystems*** is now available on [Preprints.org](https://www.preprints.org/manuscript/202610.2538). 🚀
 - *2026.8*: &nbsp;🎉🎉 one paper was accepted by EMNLP 2026
 - *2026.5*: &nbsp;🎉🎉 two papers were accepted by ICML 2026 
 - *2026.3*: &nbsp;🎉🎉 one paper was accepted by TKDE 2026 
 - *2026.2*: &nbsp;🎉🎉 one paper was accepted by ICDE 2026 
-- *2026.1*: &nbsp;🎉🎉 one paper was accepted by ICLR 2026 
 
 # 📝 Selected Publications 
 
@@ -42,14 +44,46 @@ I have published more than 100 papers at the top international AI conferences wi
 <input class="publication-filter-input" type="radio" name="publication-filter" id="filter-hypergraph" checked>
 <input class="publication-filter-input" type="radio" name="publication-filter" id="filter-graph-mining">
 <input class="publication-filter-input" type="radio" name="publication-filter" id="filter-tabular">
+<input class="publication-filter-input" type="radio" name="publication-filter" id="filter-agent-security">
 
 <div class="publication-filters" role="group" aria-label="Filter selected publications">
   <label class="publication-filter" for="filter-hypergraph">Hypergraph Learning</label>
   <label class="publication-filter" for="filter-graph-mining">Graph Mining</label>
   <label class="publication-filter" for="filter-tabular">Tabular Learning</label>
+  <label class="publication-filter" for="filter-agent-security">Agent Security</label>
 </div>
 
 <div id="selected-publications">
+
+<div class='paper-box' data-category="agent-security">
+  <div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='/images/paper%20icon/CSUR-KEAttack.png' alt="Overview of knowledge extraction attacks and defenses in LLM agent ecosystems"></div></div>
+  <div class='paper-box-text' markdown="1">
+
+[A Survey of Knowledge Extraction Attacks and Defenses in LLM Agent Ecosystems](https://www.preprints.org/manuscript/202610.2538)
+
+**Fan Li**, Sijia Xu, Mengting Pan, Chen Chen, Ying Zhang, Wenjie Zhang, and Xiaoyang Wang<sup>\*</sup>
+
+**Preprints.org preprint**, 2026
+
+[[Preprint](https://www.preprints.org/manuscript/202610.2538)]
+
+  </div>
+</div>
+
+<div class='paper-box' data-category="agent-security">
+  <div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='/images/paper%20icon/Arxiv-SGRE.png' alt="Overview of Answer-then-Edit"></div></div>
+  <div class='paper-box-text' markdown="1">
+
+[Answer-then-Edit: Reasoning Skeleton Editing for Anti-Distillation with Preserved Utility](https://arxiv.org/pdf/2607.20440)
+
+**Fan Li**, Mengting Pan, Sijia Xu, Xiaoyang Wang, Chen Chen, and Wenjie Zhang
+
+**arXiv preprint**, 2026
+
+[[PDF](https://arxiv.org/pdf/2607.20440)]
+
+  </div>
+</div>
 
 <!--
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
@@ -240,21 +274,6 @@ Mengting Pan, **Fan Li<sup>\*</sup>**, Chen Chen, Xiaoyang Wang
 **arXiv preprint**, 2026
 
 [[PDF](https://arxiv.org/pdf/2605.16815)]
-
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='/images/paper%20icon/Arxiv-SGRE.png' alt="Overview of Answer-then-Edit"></div></div>
-  <div class='paper-box-text' markdown="1">
-
-[Answer-then-Edit: Reasoning Skeleton Editing for Anti-Distillation with Preserved Utility](https://arxiv.org/pdf/2607.20440)
-
-**Fan Li**, Mengting Pan, Sijia Xu, Xiaoyang Wang, Chen Chen, and Wenjie Zhang
-
-**arXiv preprint**, 2026
-
-[[PDF](https://arxiv.org/pdf/2607.20440)]
 
   </div>
 </div>
