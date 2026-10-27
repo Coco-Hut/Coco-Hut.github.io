@@ -127,8 +127,7 @@ body {
 
 #filter-hypergraph:checked ~ .publication-filters label[for="filter-hypergraph"],
 #filter-graph-mining:checked ~ .publication-filters label[for="filter-graph-mining"],
-#filter-tabular:checked ~ .publication-filters label[for="filter-tabular"],
-#filter-agent-security:checked ~ .publication-filters label[for="filter-agent-security"] {
+#filter-tabular:checked ~ .publication-filters label[for="filter-tabular"] {
     color: #fff;
     background: linear-gradient(135deg, #356fa8, #214d80);
     border-color: transparent;
@@ -137,16 +136,14 @@ body {
 
 #filter-hypergraph:focus-visible ~ .publication-filters label[for="filter-hypergraph"],
 #filter-graph-mining:focus-visible ~ .publication-filters label[for="filter-graph-mining"],
-#filter-tabular:focus-visible ~ .publication-filters label[for="filter-tabular"],
-#filter-agent-security:focus-visible ~ .publication-filters label[for="filter-agent-security"] {
+#filter-tabular:focus-visible ~ .publication-filters label[for="filter-tabular"] {
     outline: 3px solid rgba(53, 111, 168, 0.35);
     outline-offset: 2px;
 }
 
 #filter-hypergraph:checked ~ #selected-publications .paper-box:not([data-category="hypergraph"]),
 #filter-graph-mining:checked ~ #selected-publications .paper-box:not([data-category="graph-mining"]),
-#filter-tabular:checked ~ #selected-publications .paper-box:not([data-category="tabular"]),
-#filter-agent-security:checked ~ #selected-publications .paper-box:not([data-category="agent-security"]) {
+#filter-tabular:checked ~ #selected-publications .paper-box:not([data-category="tabular"]) {
     display: none !important;
 }
 
