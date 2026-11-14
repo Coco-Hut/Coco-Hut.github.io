@@ -28,11 +28,11 @@ I have published more than 100 papers at the top international AI conferences wi
 **📢📢 We provide the first systematic survey of knowledge extraction threats and defenses in LLM agent ecosystems ([paper](https://www.preprints.org/manuscript/202610.2538)). We hope this survey raises awareness of copyright threats to knowledge assets in the age of AI agents and inspires stronger efforts to protect them.**
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 one paper was accepted by KDD 2027
 - *2026.10*: &nbsp;Our paper ***A Survey of Knowledge Extraction Attacks and Defenses in LLM Agent Ecosystems*** is now available on [Preprints.org](https://www.preprints.org/manuscript/202610.2538). 🚀
 - *2026.8*: &nbsp;🎉🎉 one paper was accepted by EMNLP 2026
 - *2026.5*: &nbsp;🎉🎉 two papers were accepted by ICML 2026 
 - *2026.3*: &nbsp;🎉🎉 one paper was accepted by TKDE 2026 
-- *2026.2*: &nbsp;🎉🎉 one paper was accepted by ICDE 2026 
 
 # 📝 Selected Publications 
 
@@ -52,6 +52,21 @@ I have published more than 100 papers at the top international AI conferences wi
 </div>
 
 <div id="selected-publications">
+
+<div class='paper-box' data-category="graph-mining">
+  <div class='paper-box-image'><div><div class="badge">KDD 2027</div><img src='/images/paper%20icon/Arxiv-CoGBD.png' alt="Overview of Universal Graph Backdoor Defense"></div></div>
+  <div class='paper-box-text' markdown="1">
+
+[Universal Graph Backdoor Defense: A Feature-based Homophily Perspective](https://arxiv.org/pdf/2605.16815)
+
+Mengting Pan, **Fan Li<sup>\*</sup>**, Chen Chen, Xiaoyang Wang
+
+**ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)**, 2027
+
+[[PDF](https://arxiv.org/pdf/2605.16815)]
+
+  </div>
+</div>
 
 <!--
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
@@ -257,21 +272,6 @@ Sijia Xu, **Fan Li<sup>\*</sup>**, Xiaoyang Wang, Zhengyi Yang, Xuemin Lin
 **arXiv preprint**, 2026
 
 [[PDF](https://arxiv.org/pdf/2607.20440)]
-
-  </div>
-</div>
-
-<div class='paper-box'>
-  <div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='/images/paper%20icon/Arxiv-CoGBD.png' alt="Overview of Universal Graph Backdoor Defense"></div></div>
-  <div class='paper-box-text' markdown="1">
-
-[Universal Graph Backdoor Defense: A Feature-based Homophily Perspective](https://arxiv.org/pdf/2605.16815)
-
-Mengting Pan, **Fan Li<sup>\*</sup>**, Chen Chen, Xiaoyang Wang
-
-**arXiv preprint**, 2026
-
-[[PDF](https://arxiv.org/pdf/2605.16815)]
 
   </div>
 </div>
