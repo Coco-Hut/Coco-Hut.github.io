@@ -28,6 +28,7 @@ I have published more than 100 papers at the top international AI conferences wi
 **📢📢 We provide the first systematic survey of knowledge extraction threats and defenses in LLM agent ecosystems ([paper](https://www.preprints.org/manuscript/202610.2538)). We hope this survey raises awareness of copyright threats to knowledge assets in the age of AI agents and inspires stronger efforts to protect them.**
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 one paper was accepted by ICLR 2027
 - *2026.11*: &nbsp;🎉🎉 one paper was accepted by KDD 2027
 - *2026.10*: &nbsp;Our paper ***A Survey of Knowledge Extraction Attacks and Defenses in LLM Agent Ecosystems*** is now available on [Preprints.org](https://www.preprints.org/manuscript/202610.2538). 🚀
 - *2026.8*: &nbsp;🎉🎉 one paper was accepted by EMNLP 2026
@@ -52,6 +53,19 @@ I have published more than 100 papers at the top international AI conferences wi
 </div>
 
 <div id="selected-publications">
+
+<div class='paper-box' data-category="hypergraph">
+  <div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='/images/paper%20icon/ICLR27-DPHIA.png' alt="Overview of DPHIA"></div></div>
+  <div class='paper-box-text' markdown="1">
+
+**Stealthy Yet Effective: In-Distribution Node Injection Attacks for Hyperedge Prediction**
+
+Mengting Pan, **Fan Li**, Chen Chen, Xiaoyang Wang, and Wenjie Zhang
+
+**International Conference on Learning Representations (ICLR)**, 2027
+
+  </div>
+</div>
 
 <div class='paper-box' data-category="graph-mining">
   <div class='paper-box-image'><div><div class="badge">KDD 2027</div><img src='/images/paper%20icon/Arxiv-CoGBD.png' alt="Overview of Universal Graph Backdoor Defense"></div></div>
@@ -293,14 +307,18 @@ Sijia Xu, **Fan Li<sup>\*</sup>**, Xiaoyang Wang, Zhengyi Yang, Xuemin Lin
 **Program Committee Member:**
 
 - ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD): 2025, 2026, 2027;
-- International Conference on Learning Representations (ICLR): 2026;
+- International Conference on Learning Representations (ICLR): 2026, 2027;
 - International Conference on Machine Learning (ICML): 2026.
 - Conference on Neural Information Processing Systems (NeurIPS): 2026;
 - International Conference on Database Systems for Advanced Applications (DASFAA): 2027.
-- ACM The Web Conference (WWW): 2025;
+- ACM The Web Conference (WWW): 2025, 2026, 2027;
 - Annual AAAI Conference on Artificial Intelligence (AAAI): 2026, 2027;
 
 **Journal Reviewer:**
+
+- IEEE Transactions on Information Forensics and Security (TIFS).
+
+- IEEE Transactions on Neural Networks and Learning Systems (TNNLS).
 
 - ACM Transactions on Knowledge Discovery from Data (TKDD).
 
