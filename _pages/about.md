@@ -60,7 +60,7 @@ I have published more than 100 papers at the top international AI conferences wi
 
 **Stealthy Yet Effective: In-Distribution Node Injection Attacks for Hyperedge Prediction**
 
-Mengting Pan, **Fan Li**, Chen Chen, Xiaoyang Wang, and Wenjie Zhang
+Mengting Pan, **Fan Li<sup>\*</sup>**, Chen Chen, Xiaoyang Wang, and Wenjie Zhang
 
 **International Conference on Learning Representations (ICLR)**, 2027
 
